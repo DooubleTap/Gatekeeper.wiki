@@ -1,0 +1,1 @@
+For bug or suggestions, please use the issues: [text](https://github.com/DooubleTap/Whitelister/issues)
